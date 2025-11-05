@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería Interactiva de Creaciones</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="light-mode">
+    <header class="header">
+        <nav class="nav">
+            <a href="#" class="nav-logo">Galería Creativa <i class="fas fa-palette logo-icon"></i></a>
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Explorar</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Favoritos</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Acerca De</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle">
+                <i class="fas fa-sun"></i> <!-- Icono inicial para el modo claro -->
+            </button>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <section class="gallery-section">
+            <h1 class="section-title">Nuestras Últimas Creaciones <i class="fas fa-brush title-icon"></i></h1>
+            <p class="section-description">Haz clic en una imagen para añadirla a tu selección. Haz clic en un elemento de la lista para eliminarlo.</p>
+
+            <div class="image-stack-container">
+                <!-- Uso de imágenes más temáticas y de alta calidad -->
+                <div class="image-card" data-name="Montañas Esmeralda">
+                    <img src="img/emerald-lake-7029578_1280.jpg" alt="Montañas Esmeralda">
+                    <div class="image-info">Montañas Esmeralda <i class="fas fa-check-circle select-icon"></i></div>
+                </div>
+                <div class="image-card" data-name="Bosque Mágico">
+                    <img src="img/pngtree-magical-enchanted-forest-path-with-glowing-fairy-lights-and-lush-greenery-picture-image_16580569.jpg" alt="Bosque Mágico">
+                    <div class="image-info">Bosque Mágico <i class="fas fa-check-circle select-icon"></i></div>
+                </div>
+                <div class="image-card" data-name="Cascada Luminosa">
+                    <img src="img/04-Neon-Luminance-Cascadas-luminosas.webp" alt="Cascada Luminosa">
+                    <div class="image-info">Cascada Luminosa <i class="fas fa-check-circle select-icon"></i></div>
+                </div>
+                <div class="image-card" data-name="Picos Nevados">
+                    <img src="img/depositphotos_399899832-stock-photo-mount-chaberton-131-meters-high.jpg" alt="Picos Nevados">
+                    <div class="image-info">Picos Nevados <i class="fas fa-check-circle select-icon"></i></div>
+                </div>
+                <div class="image-card" data-name="Amanecer Desértico">
+                    <img src="img/paisaje-desértico-con-un-amanecer-vívido-y-cielos-al-atardecer-colores-cálidos-de-tonos-fríos-puesta-sol-brusco-atardeceres-275335895.webp" alt="Amanecer Desértico">
+                    <div class="image-info">Amanecer Desértico <i class="fas fa-check-circle select-icon"></i></div>
+                </div>
+                <div class="image-card" data-name="Ciudad Ciberpunk">
+                    <img src="img/cyberpunk-city-background-kgeif1pkhnrqjam7.jpg" alt="Ciudad Ciberpunk">
+                    <div class="image-info">Ciudad Ciberpunk <i class="fas fa-check-circle select-icon"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <aside class="selection-panel">
+            <h2 class="panel-title">Tu Selección <i class="fas fa-list-check panel-icon"></i></h2>
+            <ul id="selected-items-list" class="selected-items-list">
+                <li class="empty-message">Aún no has seleccionado nada...</li>
+            </ul>
+            <button id="clear-selection-btn" class="clear-button"><i class="fas fa-trash-alt"></i> Limpiar Selección</button>
+        </aside>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
